@@ -6,101 +6,98 @@
 ---
 
 <a id="it"></a>
-# 👋 Ciao, sono Nicolò Favagrossa
+# Nicolò Favagrossa
 
-Sono uno studente magistrale in Fisica (indirizzo Particelle e Astroparticelle) all'Università degli Studi di Milano. Il mio percorso si divide tra la ricerca fondamentale — in particolare l'analisi dati per l'esperimento JUNO — e l'esperienza pratica sul campo. Ho infatti lavorato per oltre due anni come Junior R&D Lab Technician presso Prometheus, una startup del settore energetico al Kilometro Rosso.
+Studente al secondo anno della magistrale in Fisica (indirizzo Particelle e Astroparticelle) all'[Università degli Studi di Milano](https://www.unimi.it/it/corsi/laurea-magistrale/fisica-magistrale).
 
-Mi piace "sporcarmi le mani" sia con il codice che in laboratorio: cerco costantemente di unire il rigore analitico del mondo accademico con la concretezza e il problem-solving tipici delle startup. Attualmente sto cercando opportunità in laboratori internazionali per continuare a fare ricerca nel campo della fisica delle alte energie e non solo.
+Mi occupo di analisi dati e simulazioni per la fisica sperimentale delle alte energie e delle astroparticelle: dalla tesi triennale sui primi dati del rivelatore di neutrini **JUNO** fino a simulazioni di rivelatori in **Geant4** e analisi di open data (ATLAS, IceCube, Pierre Auger). Prima della magistrale ho lavorato per oltre due anni come Junior R&D Lab Technician in Prometheus (Kilometro Rosso), esperienza che mi ha lasciato molta dimestichezza con strumentazione, sensori e gestione pratica dei setup sperimentali.
 
-💼 [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) | ✉️ [Contattami](mailto:nicolo.favagrossa@gmail.com) | 🎓 [Fisica (Magistrale): Università degli Studi di Milano](https://www.unimi.it/it/corsi/laurea-magistrale/fisica-magistrale)
+[LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) • [Email](mailto:nicolo.favagrossa@gmail.com)
 
 ---
 
-## 🛠 Competenze e Strumenti
+### Strumenti e Competenze
 
 <p>
   <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=flat-square&logo=Jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/ROOT-CERN-00599C?style=flat-square" alt="CERN ROOT" />
+  <img src="https://img.shields.io/badge/Geant4-Simulation-2E6B9E?style=flat-square" alt="Geant4" />
   <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=flat-square&logo=Jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25.svg?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/ROOT-CERN-blue?style=flat-square" alt="CERN ROOT" />
   <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/LaTeX-47A141?style=flat-square&logo=LaTeX&logoColor=white" alt="LaTeX" />
 </p>
 
-- **Analisi Dati:** Metodi Monte Carlo, fit di verosimiglianza, analisi statistica delle incertezze ed elaborazione di grandi moli di dati per l'estrazione del segnale dal rumore di fondo.
-- **Fisica & R&D:** Fisica dei raggi cosmici, rivelatori di particelle, gestione operativa di setup sperimentali e calibrazione di sensori.
+- **Analisi dati e statistica:** PyROOT, fit di massima verosimiglianza (binnati e unbinned), metodi Monte Carlo, stima del fondo e propagazione delle incertezze.
+- **Rivelatori e simulazioni:** Modellazione di apparati sperimentali in Geant4, fisica dei neutrini e dei raggi cosmici, acquisizione dati (DAQ) e calibrazione di sensori.
 
 ---
 
-## 🚀 Progetti Principali
+### Progetti Selezionati
 
-- 💥 **[atlas-hzz4l-analysis](https://github.com/NicoFava/atlas-hzz4l-analysis)**: Analisi dati basata su PyROOT per la ricostruzione del decadimento del Bosone di Higgs nel canale $H \rightarrow ZZ^* \rightarrow 4\ell$. Sviluppata su 10 fb⁻¹ di ATLAS Open Data (13 TeV), include pipeline batch, cutflow cinematici e produzione di plot da pubblicazione con ratio pad e incertezze statistiche.
-- 🔬 **[higgs-production-analysis](https://github.com/NicoFava/higgs-production-analysis)**: Analisi cinematica per l'identificazione dei meccanismi di produzione del bosone di Higgs (VBF, ggF, WH, ZH) ad LHC. Combina simulazioni Monte Carlo (MadGraph5, Pythia8, Delphes) e analisi di dataset "ciechi" tramite PyROOT, concentrandosi sull'isolamento del segnale Vector Boson Fusion (VBF).
-- 🧊 **[icecube-neutrino-analysis](https://github.com/NicoFava/icecube-neutrino-analysis)**: Ricerca di sorgenti puntiformi di neutrini astrofisici utilizzando i dati pubblici di IceCube (Tracks 2008-2022). Implementa un'analisi di massima verosimiglianza non binnata (tramite SkyLLH) e stima del fondo via data scrambling, producendo mappe celesti (HEALPix) e scan di p-value.
-- 🔭 **[auger-anisotropy-scan](https://github.com/NicoFava/auger-anisotropy-scan)**: Una suite avanzata in Python per l'analisi statistica dei raggi cosmici ad altissima energia. Sfrutta metodi Monte Carlo ottimizzati per individuare clustering e anisotropie attorno a sorgenti extragalattiche (come Centaurus A).
-- 🌌 **[juno-cosmic-muons-analysis](https://github.com/NicoFava/juno-cosmic-muons-analysis)**: Il framework in C++/ROOT sviluppato per il mio lavoro di tesi. È un metodo di analisi indipendente progettato per identificare e caratterizzare i muoni cosmici a partire dai primissimi dati grezzi acquisiti dal rivelatore JUNO.
+- **[juno-cosmic-muons-analysis](https://github.com/NicoFava/juno-cosmic-muons-analysis)** — Framework in C++/ROOT sviluppato per la mia tesi triennale per identificare e caratterizzare i muoni cosmici sui primi dati grezzi del rivelatore JUNO.
+- **[icecube-neutrino-analysis](https://github.com/NicoFava/icecube-neutrino-analysis)** — Ricerca di sorgenti puntiformi di neutrini astrofisici su dati pubblici IceCube (Tracks 2008–2022) tramite massima verosimiglianza unbinned (`SkyLLH`), stima del fondo via data scrambling e mappe `HEALPix`.
+- **[auger-anisotropy-scan](https://github.com/NicoFava/auger-anisotropy-scan)** — Analisi statistica in Python sui dati pubblici dell'Osservatorio Pierre Auger per la ricerca di clustering e anisotropie nei raggi cosmici ad altissima energia (tra cui Centaurus A) con simulazioni Monte Carlo.
+- **[atlas-hzz4l-analysis](https://github.com/NicoFava/atlas-hzz4l-analysis)** — Ricostruzione del bosone di Higgs nel canale $H \rightarrow ZZ^* \rightarrow 4\ell$ su 10 fb⁻¹ di ATLAS Open Data (13 TeV) in PyROOT, con pipeline batch, cutflow cinematici e plot con ratio pad.
+- **[higgs-production-analysis](https://github.com/NicoFava/higgs-production-analysis)** — Discriminazione dei meccanismi di produzione dell'Higgs ad LHC (focus su VBF rispetto a ggF, WH, ZH), combinando simulazioni Monte Carlo (MadGraph5, Pythia8, Delphes) e analisi cieca in PyROOT.
 
 ---
 
-## 📫 Contatti e Altro
+### In questo momento
 
-- 🔭 **In questo momento:** Sto preparando gli esami della magistrale e cerco collaborazioni, internship o fellowship in laboratori di fisica sperimentale.
-- 💡 **Fun fact:** Oltre alla fisica sono un grande appassionato di Lego.
-- ✉️ **Dove trovarmi:** Scrivimi su [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) o via email, rispondo sempre volentieri per una chiacchierata su fisica, codice o future collaborazioni!
+Sto completando gli ultimi esami della magistrale in vista della tesi sperimentale con il gruppo JUNO, con l'obiettivo di proseguire con un dottorato in fisica delle particelle o astroparticelle. Per parlare di fisica, rivelatori, codice o possibili collaborazioni scrivimi pure via [email](mailto:nicolo.favagrossa@gmail.com) o su [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/).
 
 <br><br>
 
 ---
----
 
 <a id="en"></a>
-# 👋 Hi, I'm Nicolò Favagrossa
+# Nicolò Favagrossa
 
-I'm a Master's student in Physics (Particles & Astroparticles) at the University of Milan. My background sits at the intersection of fundamental physics research—specifically data analysis for the JUNO neutrino experiment—and hands-on engineering. I spent over two years working as a Junior R&D Lab Technician at Prometheus, an energy startup based at Kilometro Rosso.
+Second-year Master's student in Particle & Astroparticle Physics at the [University of Milan](https://www.unimi.it/en/education/master-programme/physics-master-programme).
 
-I enjoy getting my hands dirty with both code and hardware, combining the rigorous analytical approach of academia with the fast-paced problem-solving mindset of a startup. I'm currently looking for research opportunities and fellowships in international High-Energy Physics (HEP) labs.
+I work on data analysis and detector simulations for experimental high-energy and astroparticle physics—from my Bachelor's thesis on early data from the **JUNO** neutrino detector to **Geant4** modeling and public dataset analyses (ATLAS, IceCube, Pierre Auger). Before my Master's, I spent over two years as a Junior R&D Lab Technician at Prometheus (Kilometro Rosso), building hands-on experience with lab instrumentation, sensors, and experimental setups.
 
-💼 [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) | ✉️ [Contact Me](mailto:nicolo.favagrossa@gmail.com) | 🎓 [Physics (master programme): University of Milan](https://www.unimi.it/en/education/master-programme/physics-master-programme)
+[LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) • [Email](mailto:nicolo.favagrossa@gmail.com)
 
 ---
 
-## 🛠 Skills & Tools
+### Stack & Skills
 
 <p>
   <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=flat-square&logo=Jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/ROOT-CERN-00599C?style=flat-square" alt="CERN ROOT" />
+  <img src="https://img.shields.io/badge/Geant4-Simulation-2E6B9E?style=flat-square" alt="Geant4" />
   <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=flat-square&logo=Jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25.svg?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/ROOT-CERN-blue?style=flat-square" alt="CERN ROOT" />
   <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/LaTeX-47A141?style=flat-square&logo=LaTeX&logoColor=white" alt="LaTeX" />
 </p>
 
-- **Data Analysis:** Monte Carlo methods, likelihood fits, statistical uncertainty analysis, and background noise reduction in large datasets.
-- **Physics & R&D:** Cosmic ray physics, particle detectors, operational management of experimental setups, and sensor calibration.
+- **Data Analysis & Statistics:** PyROOT, binned and unbinned maximum likelihood fits, Monte Carlo methods, background estimation, and statistical uncertainty propagation.
+- **Detectors & Simulations:** Experimental setup modeling in Geant4, neutrino and cosmic-ray physics, DAQ workflows, and sensor calibration.
 
 ---
 
-## 🚀 Main Projects
+### Selected Projects
 
-- 💥 **[atlas-hzz4l-analysis](https://github.com/NicoFava/atlas-hzz4l-analysis)**: PyROOT-based data analysis for reconstructing the Higgs boson decay in the $H \rightarrow ZZ^* \rightarrow 4\ell$ channel. Built using 10 fb⁻¹ of ATLAS Open Data (13 TeV), featuring automated batch pipelines, kinematic cutflows, and publication-style "Money Plots" with ratio pads and statistical uncertainties.
-- 🔬 **[higgs-production-analysis](https://github.com/NicoFava/higgs-production-analysis)**: Kinematic analysis to identify Higgs boson production mechanisms (VBF, ggF, WH, ZH) at the LHC. Combines Monte Carlo simulations (MadGraph5, Pythia8, Delphes) with blind dataset analysis using PyROOT, focusing on discriminating the Vector Boson Fusion (VBF) signal.
-- 🧊 **[icecube-neutrino-analysis](https://github.com/NicoFava/icecube-neutrino-analysis)**: Search for point-like sources of astrophysical neutrinos using IceCube public data (Tracks 2008-2022). Implements an unbinned maximum likelihood analysis (via SkyLLH) and background estimation through data scrambling, producing HEALPix skymaps and p-value scans.
-- 🔭 **[auger-anisotropy-scan](https://github.com/NicoFava/auger-anisotropy-scan)**: An advanced Python suite for the statistical analysis of ultra-high-energy cosmic rays. I use optimized Monte Carlo methods to detect clustering and anisotropies around extragalactic sources like Centaurus A.
-- 🌌 **[juno-cosmic-muons-analysis](https://github.com/NicoFava/juno-cosmic-muons-analysis)**: The C++/ROOT framework I built for my Bachelor's thesis. It provides an independent analysis method to identify and characterize cosmic muons using the very first raw data from the JUNO detector.
+- **[juno-cosmic-muons-analysis](https://github.com/NicoFava/juno-cosmic-muons-analysis)** — C++/ROOT framework developed for my BSc thesis to independently identify and characterize cosmic muons in the earliest raw data from the JUNO detector.
+- **[icecube-neutrino-analysis](https://github.com/NicoFava/icecube-neutrino-analysis)** — Search for point-like astrophysical neutrino sources on public IceCube data (Tracks 2008–2022) using unbinned maximum likelihood (`SkyLLH`), background estimation via data scrambling, and `HEALPix` skymaps.
+- **[auger-anisotropy-scan](https://github.com/NicoFava/auger-anisotropy-scan)** — Python statistical analysis on public Pierre Auger Observatory data searching for ultra-high-energy cosmic-ray clustering and anisotropies (including around Centaurus A) via Monte Carlo simulations.
+- **[atlas-hzz4l-analysis](https://github.com/NicoFava/atlas-hzz4l-analysis)** — PyROOT reconstruction of the Higgs boson in the $H \rightarrow ZZ^* \rightarrow 4\ell$ channel on 10 fb⁻¹ of ATLAS Open Data (13 TeV), with automated batch pipelines, kinematic cutflows, and ratio-pad plots.
+- **[higgs-production-analysis](https://github.com/NicoFava/higgs-production-analysis)** — Kinematic discrimination of LHC Higgs production modes (focusing on VBF vs. ggF, WH, ZH), combining Monte Carlo simulations (MadGraph5, Pythia8, Delphes) with blind analysis in PyROOT.
 
 ---
 
-## 📫 Get in Touch
+### Currently
 
-- 🔭 **Currently:** Finishing my Master's coursework and actively seeking research internships/fellowships in experimental physics.
-- 💡 **Fun fact:** My path into physics was probably hardcoded by a childhood diet of space documentaries and Lego.
-- ✉️ **Contact:** Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) or via email. I'm always open to discussing physics, programming, or future collaborations!
+Wrapping up my Master's coursework ahead of my experimental thesis with the JUNO group, aiming to pursue a PhD in particle or astroparticle physics. Feel free to reach out via [email](mailto:nicolo.favagrossa@gmail.com) or [LinkedIn](https://www.linkedin.com/in/nicolo-favagrossa/) to discuss physics, detectors, code, or collaborations.
 
 ---
 <p align="center">
